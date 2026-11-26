@@ -29,7 +29,7 @@ Audited against the original assignment PDF on 26 November 2026. Both forms are 
 
 The Git index contained zero tracked files. Checked the 141 then-visible submission candidates, including binary files, against configured secret values without printing them. No exact matches surfaced. Common credential signatures and legacy personal-reference path checks returned no findings. Git ignores `.env`, `.env.bak`, `private/` and `reference/`. No private consent evidence was opened.
 
-**Public release set verified locally.** Git-unignored release set contains 83 files. Checked all 83 files against `.env` secret values without printing them: 0 secret hits. Output allowlist admits eight selected fictional frame copies with their manifest, two lighting-state frames (`shot02_power_on.png`, `shot08_before_return.png`), eight hash-verified Charon WAVs with their manifest, and the storyboard-pinned score (`8086e609-976a-e8d7-4654-ce72f0adaa9e.wav`). Generated archives, old movies, test media and private bundles are excluded. Remote release remains unverified until committed and pushed.
+**Public release set verified locally.** The public release contains 84 files. Checked the release files against `.env` secret values without printing them: 0 secret hits. Output allowlist admits eight selected fictional frame copies with their manifest, two lighting-state frames (`shot02_power_on.png`, `shot08_before_return.png`), eight hash-verified Charon WAVs with their manifest, and the storyboard-pinned score (`8086e609-976a-e8d7-4654-ce72f0adaa9e.wav`). Generated archives, old movies, test media and private bundles are excluded. GitHub reports public visibility.
 
 **Isolated release-directory replay verified.** Tested in an isolated directory (`$env:TEMP\mebrat-hede-clean-clone` — note: a file-copy reproduction of the intended public release set, not an actual Git clone) containing only the 83 public release files plus `.env` (blank API keys, `FFMPEG_PATH` and `FFPROBE_PATH` pointing to FFmpeg 9.1).
 - `main.py validate`: passed (`storyboard OK: 8 shots, planned 75s`).
@@ -37,7 +37,7 @@ The Git index contained zero tracked files. Checked the 141 then-visible submiss
 - `main.py film --approved` (run `20261126T112702Z-18fcf5`): reproduced both exports with 0 external AI calls — `16x9` (`1920x1080`, `86.417s`, `-15.3 LUFS`, `-1.3 dBTP`) and `9x16` (`1080x1920`, `86.417s`, `-15.3 LUFS`, `-1.3 dBTP`).
 - Repeat `main.py film --approved` (run `20261126T114528Z-449a7b`): `script: cached`, all 16 shots `cached`, mix and both exports `cache_hit` (20 `cache_hit`, 0 `model_call`).
 
-**Prerequisites and limitations:** Isolated release-directory offline replay requires Python 3.14 (or compatible 3.12+), `requirements.txt`, FFmpeg/FFprobe 9.1 (on `PATH` or in `.env`), and Windows Arial (for burned subtitles/end card, or fontconfig fallback). Re-generating new narration or keyframes requires valid `.env` API keys and respects free-tier quotas (Gemini TTS 3 RPM / 10 RPD). Actual Git clone verification remains pending until repository commit and push are authorized.
+**Prerequisites and limitations:** Isolated release-directory offline replay requires Python 3.14 (or compatible 3.12+), `requirements.txt`, FFmpeg/FFprobe 9.1 (on `PATH` or in `.env`), and Windows Arial (for burned subtitles/end card, or fontconfig fallback). Re-generating new narration or keyframes requires valid `.env` API keys and respects free-tier quotas (Gemini TTS 3 RPM / 10 RPD). Actual Git clone verification is recorded below.
 
 ## Walkthrough · five minutes maximum
 
@@ -50,7 +50,7 @@ The Git index contained zero tracked files. Checked the 141 then-visible submiss
 
 1. Clear the privacy gate, select approved film assets and review both final exports (50). Both audience tests and creator approval are recorded. Both final encodes match the approved subtitle editions.
 2. Finish the separate report (30) and record the walkthrough (30). Prepare for the Assignment 1 AI interview covering pipeline design, an experiment, a failure and what changed after audience feedback. It covers the film too.
-3. Verify actual Git clean-clone replay (once pushed) alongside the verified isolated release-directory replay, per-shot invalidation and complete sanitized logs (20). Publish the creator-written AI-labelled post (20).
+3. Use the published clean-clone evidence below. Publish the creator-written AI-labelled post (20).
 4. Close the experiment-count, evidence, licence and measurement gaps above. Preserve observed failures. Report missing timings as unknown.
 5. Submit both forms and test grader access signed out or by explicit sharing. Local files are identified below; hosted links are outstanding.
 
@@ -59,7 +59,7 @@ The Git index contained zero tracked files. Checked the 141 then-visible submiss
 | B2W0: AI-Content Generation - Codebase and Report | Public GitHub repository URL | Separate PDF, Word report or accessible report link. Include README, storyboard, schema, pipeline, inspectable approved outputs, runs.jsonl, DESIGN, ARCHITECTURE, EXPERIMENTS, FAILURES, COSTS and ETHICS. Code graders read written evidence. |
 | B2W0: AI-Content Generation - Film, Walkthrough and Post (manual grade) | Accessible vertical MP4 link. Local candidate: `outputs/final/when_the_power_goes_out_9x16.mp4` | Attach to tenx the horizontal MP4 link (local candidate `outputs/final/when_the_power_goes_out_16x9.mp4`), walkthrough link and public post link or permitted screenshot. |
 
-**Final verification, 26 November.** Both approved films matched the assembly manifest and decoded locally; scratch cue 32.3 s and gathering cut 49.4 s are recorded. Offline suite: 30 passed. No handover file was present at the project root. No public repository URL or actual Git-clone replay has been verified. Reflection drafted separately. Outstanding: report attachment, recorded walkthrough, publication approval and public repo, clone test, AI-labelled creator post, hosted links and both tenx submissions.
+**Final verification, 26 November.** Both approved films matched the assembly manifest and decoded locally; scratch cue 32.3 s and gathering cut 49.4 s are recorded. Offline suite: 30 passed. No handover file was present at the project root. The public repository and clean-clone replay are verified below. Reflection drafted separately. Outstanding: report attachment, recorded walkthrough, AI-labelled creator post, hosted links and both tenx submissions.
 
 ## Final submission files and measurements
 
@@ -68,3 +68,14 @@ See PUBLIC_RELEASE_FILES.txt for the exact repository file set and WALKTHROUGH.m
 Both final streams matched the approved candidates. The 86.4 s timeline produces 86.417 s MP4s at 24 fps, H.264 and stereo AAC, −15.3 LUFS and −1.3 dBTP. The three-second AI end card is preserved. All 30 offline tests passed. Vertical encode: 28.194 s, SHA-256 4b6e85c24ad4d0df1c1dfef18fe4106514992e3c3a9ebf06b99d3331bfa0301d. Horizontal encode: 28.647 s, SHA-256 ef348a8c48e66cda9fffebb33038faafeb1c80044ef0ea3b1ea3acc7f34011e4. Final Arial style sizes are 9.6 vertical and 16.5 horizontal. Storyboard holds extend cues ending at 59.970, 71.060 and 79.010 s by 350, 350 and 500 ms. Both audience rounds had three participants. Nine generated T4 clips were reviewed. No new generation spend for promotion. See COSTS for measured and unavailable GPU metrics.
 
 Public ledger redaction: the two historical personal-likeness request IDs were removed. Timing, outcome, failure and cost evidence is retained. This local redaction makes no claim about provider retention. The superseded Shot 01 file is excluded; the manifest selects the powered Shot 02 composition for the opening.
+
+## Public clean-clone verification · 26 November 2026
+
+Cloned https://github.com/yeabsol/mebrat-hede.git over HTTPS with the Git credential helper disabled. GitHub’s unauthenticated API reported public visibility. Tested release `13e4c4afcdf22b5bebd060b757cc1e1bacc5cbeb` using existing Windows Python and FFmpeg, packaged approved inputs and blank provider credentials. Storyboard validation passed. All 30 tests passed in 7.17 s.
+
+| Approved replay | Run ID | Wall time | New ledger records |
+|---|---|---:|---|
+| First render | `20261126T151736Z-85d49e` | 372.20 s | 19 local FFmpeg operations |
+| Repeat | `20261126T152348Z-9ad6c3` | 2.40 s | 20 cache hits |
+
+Zero model calls across both runs. Both exports decoded, matched the final SHA-256 values above, measured 86.417 s, −15.3 LUFS and −1.3 dBTP, and reproduced the approved 1920×1080 and 1080×1920 films byte for byte. This verifies this Windows toolchain and the packaged-asset replay. Cross-platform binary identity and fresh model generation were not tested. The follow-up commit changes documentation only.
