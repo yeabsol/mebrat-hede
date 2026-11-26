@@ -1,0 +1,84 @@
+{
+  "items": {
+    "shot_01": {
+      "cache_key": "3c4e20ca27882fac6bfa286a21a20397338cfa0732731ce160aabcb63558dcad",
+      "path": "outputs/narration/shot_01.wav",
+      "sha256": "6efefce4467dd62b808834dfa871cfcf4aca104c8eaff8d4924cce8ed92f348e",
+      "duration_s": 10.7,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Charon",
+      "origin": "generated",
+      "latency_s": 9.934
+    },
+    "shot_02": {
+      "cache_key": "f6b03ac1d42a857112874daa466fdf09453915054ce60f27a0b3ce2dd892a011",
+      "path": "outputs/narration/shot_02.wav",
+      "sha256": "fdeb5f772e4bb5f36b46a9bc0cb82f7a241c091d48c2b46ef23f7986483cf962",
+      "duration_s": 9.63,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Charon",
+      "origin": "generated",
+      "latency_s": 4.841
+    },
+    "shot_03": {
+      "cache_key": "bd310f26c5b67b961482cc019bc593882839c5016cdae3b698bcbfd7916448fe",
+      "path": "outputs/narration/shot_03.wav",
+      "sha256": "41e4263f38a6daca00006146ddd744d71295463b807a375c5e3792f4c8a537e8",
+      "duration_s": 7.28,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Charon",
+      "origin": "generated",
+      "latency_s": 4.168
+    },
+    "shot_04": {
+      "cache_key": "111a213a0f843815084af44ff779ae850a914cd6374202d04ac12b2fe67f520c",
+      "path": "outputs/narration/shot_04.wav",
+      "sha256": "8863b14b8a0456b1e257a43dc789ef08e632168138db3af8214f0411c4d0b013",
+      "duration_s": 8.96,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Charon",
+      "origin": "generated",
+      "latency_s": 4.406
+    },
+    "shot_05": {
+      "cache_key": "2d8643057e3c41a931644e767362817b12cc189d37bb673c1333eb93e66b0299",
+      "path": "outputs/narration/shot_05.wav",
+      "sha256": "c7aac1ca1c96f8a8ee9f79da7b1f4e6843cffcd35c2b3c53adb646552fc219b2",
+      "duration_s": 8.12,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Charon",
+      "origin": "generated",
+      "latency_s": 4.879
+    },
+    "shot_06": {
+      "cache_key": "857912bba49805617e1982fd5e75c6852d75fca0028d4746b5735c82c916d2c9",
+      "path": "outputs/narration/shot_06.wav",
+      "sha256": "c60068f463fddbfd2ee4c6f10de9c5aae293836d0a583adda5c420eb50b92736",
+      "duration_s": 6.97,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Charon",
+      "origin": "generated",
+      "latency_s": 4.711
+    },
+    "shot_07": {
+      "cache_key": "7d773bb7bdf7bc9535ba838881283170ea56fde1d6ad40a7de597f38edc15527",
+      "path": "outputs/narration/shot_07.wav",
+      "sha256": "6be288734a3d03468a8b698e802a8c496c29fd6e3c8ab82e75cf618404ae65f0",
+      "duration_s": 8.06,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Charon",
+      "origin": "imported_approved_smoke_test",
+      "source": "outputs/smoke_tests/tts/shot07_gemini-3-8-flash-tts_charon.wav"
+    },
+    "shot_08": {
+      "cache_key": "ce0642d8b63df41a86fd5f2e4abd2e695134e5d1174fb2f86afae56a49eb3e3e",
+      "path": "outputs/narration/shot_08.wav",
+      "sha256": "45776ffc2453c28183ad43e4f65f4e6e327724853961ee997345e4490ba34680",
+      "duration_s": 6.01,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Charon",
+      "origin": "generated",
+      "latency_s": 4.309
+    }
+  }
+}

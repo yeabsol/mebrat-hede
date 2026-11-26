@@ -1,0 +1,78 @@
+# --- Secrets / credentials ---
+.env
+.env.*
+!.env.example
+kaggle.json
+access_token
+
+# --- Python / tooling ---
+.venv/
+venv/
+__pycache__/
+.cache/
+.pytest_cache/
+*.pyc
+
+# --- Private material (photos, consent records, assignment reference) ---
+reference/
+private/
+assets/references/private/
+
+# --- Model weights (never commit) ---
+*.safetensors
+*.ckpt
+*.pth
+
+# --- Editor / OS noise ---
+.idea/
+.vscode/
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+
+# --- Atomic-write temp files ---
+*.partial
+*.partial.*
+
+# --- Colab log before merge ---
+colab_runs.jsonl
+
+/outputs/*
+!/outputs/approved/
+/outputs/approved/*
+!/outputs/approved/README.md
+!/outputs/approved/frames.json
+/outputs/approved/shot_01.png
+!/outputs/approved/shot_02.png
+!/outputs/approved/shot_03.jpg
+!/outputs/approved/shot_04.jpg
+!/outputs/approved/shot_05.png
+!/outputs/approved/shot_06.jpg
+!/outputs/approved/shot_07.png
+!/outputs/approved/shot_08.png
+!/outputs/narration/
+/outputs/narration/*
+!/outputs/narration/manifest.json
+!/outputs/narration/shot_01.wav
+!/outputs/narration/shot_02.wav
+!/outputs/narration/shot_03.wav
+!/outputs/narration/shot_04.wav
+!/outputs/narration/shot_05.wav
+!/outputs/narration/shot_06.wav
+!/outputs/narration/shot_07.wav
+!/outputs/narration/shot_08.wav
+!/outputs/music/
+/outputs/music/*
+!/outputs/music/candidates/
+/outputs/music/candidates/*
+!/outputs/music/candidates/music/
+/outputs/music/candidates/music/*
+!/outputs/music/candidates/music/8086e609-976a-e8d7-4654-ce72f0adaa9e.wav
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+!/outputs/approved/shot02_power_on.png
+!/outputs/approved/shot08_before_return.png
